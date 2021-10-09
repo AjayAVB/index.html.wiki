@@ -1,2 +1,7 @@
-Welcome to the index.html wiki!
-<h1 style= color : #9D84B7>coming soon </h1>
+ *coming soon*
+<pre>
+<code>welcome to my wiki
+        Strat with new 
+              One 
+</code>
+</pre>
