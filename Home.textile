@@ -1,6 +1,6 @@
  *coming soon*
 <pre>
-<code>welcome to my wiki
+<code style= color :#9D84B7 >welcome to my wiki
         Strat with new 
               One 
 </code>
